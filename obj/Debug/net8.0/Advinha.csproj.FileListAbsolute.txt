@@ -1,0 +1,14 @@
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\Advinha.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\Advinha.AssemblyInfoInputs.cache
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\Advinha.AssemblyInfo.cs
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\Advinha.csproj.CoreCompileInputs.cache
+C:\projetos\csharp\Advinha\bin\Debug\net8.0\Advinha.exe
+C:\projetos\csharp\Advinha\bin\Debug\net8.0\Advinha.deps.json
+C:\projetos\csharp\Advinha\bin\Debug\net8.0\Advinha.runtimeconfig.json
+C:\projetos\csharp\Advinha\bin\Debug\net8.0\Advinha.dll
+C:\projetos\csharp\Advinha\bin\Debug\net8.0\Advinha.pdb
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\Advinha.dll
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\refint\Advinha.dll
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\Advinha.pdb
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\Advinha.genruntimeconfig.cache
+C:\projetos\csharp\Advinha\obj\Debug\net8.0\ref\Advinha.dll
